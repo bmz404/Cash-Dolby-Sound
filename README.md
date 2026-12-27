@@ -19,9 +19,17 @@ This repository contains a prompt and documentation. The agent needs to build an
 | Binaural.mp4 / .wav | Two-channel headphone playback with spatial cues baked in |
 | Master-ADM.wav | Uncompressed bed, objects and their metadata for further work |
 | JOC.mov / Atmos-Strict.mov | Experimental compatibility and strict-signalling variants for decoder testing |
-| Stems.zip / CueSheet.csv / QC.md | Revising the mix, checking sync and reviewing evidence |
+| Events.zip / CueSheet.csv / ObjectMap.csv / QC.md | Revising the mix, checking sync and reviewing evidence |
 
 If encoding fails, the prompt asks for the best available preview and a report of what failed. Keep the original MOV for testing. A social platform may transcode the audio.
+
+## One sound per track
+
+Each occurrence gets its own ID, timeline track and WAV. Three steps with separate impact, scuff and bass layers yield nine editable tracks. You can mute only the second scuff and keep the footfall and wind. Continuous sources stay separate, even when they overlap.
+
+Open the extracted project with its media folders intact, or spot each WAV to its BWF timestamp. The cue sheet lists sample offsets. Reverb and delay returns have their own files linked to the source. The ADM encoding copy can reuse object slots without merging the original tracks. The example below predates this editing rule.
+
+A prompt cannot guarantee isolation. The agent should regenerate contaminated takes, flag unresolved recordings separately and disclose any missing listening checks.
 
 ## What we checked
 
